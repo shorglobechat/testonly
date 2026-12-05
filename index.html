@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUC | Abrari Ulama Council</title>
+
+<!-- Bootstrap CSS + Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Your existing CSS (unchanged) + small popup CSS -->
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar sticky-top" id="home">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <span class="brand-mark">AUC</span><span>Abrari Ulama Council</span>
+    </a>
+    <button class="sidebar-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#aucSidebar" aria-controls="aucSidebar" aria-label="Open navigation menu">
+      <i class="bi bi-list"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- RIGHT SIDEBAR -->
+<div class="offcanvas offcanvas-end auc-sidebar" tabindex="-1" id="aucSidebar" aria-labelledby="aucSidebarLabel">
+  <div class="offcanvas-header">
+    <a href="#home" class="sidebar-brand" data-bs-dismiss="offcanvas">
+      <span class="brand-mark">AUC</span><span id="aucSidebarLabel">Abrari Ulama Council</span>
+    </a>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p class="sidebar-label">MAIN MENU</p>
+    <ul class="sidebar-links">
+      <li><a href="#home" data-bs-dismiss="offcanvas"><i class="bi bi-house"></i> Home</a></li>
+      <li><a href="#about" data-bs-dismiss="offcanvas"><i class="bi bi-info-circle"></i> About AUC</a></li>
+      <li><a href="#leadership" data-bs-dismiss="offcanvas"><i class="bi bi-people"></i> Leadership</a></li>
+      <li><a href="#alumni" data-bs-dismiss="offcanvas"><i class="bi bi-person-vcard"></i> Alumni Directory</a></li>
+      <li><a href="#activities" data-bs-dismiss="offcanvas"><i class="bi bi-calendar-check"></i> Activities</a></li>
+      <li><a href="#events" data-bs-dismiss="offcanvas"><i class="bi bi-calendar-event"></i> Events</a></li>
+      <li><a href="#news" data-bs-dismiss="offcanvas"><i class="bi bi-newspaper"></i> News &amp; Updates</a></li>
+      <li><a href="#gallery" data-bs-dismiss="offcanvas"><i class="bi bi-images"></i> Gallery</a></li>
+      <li><a href="#contact" data-bs-dismiss="offcanvas"><i class="bi bi-envelope"></i> Contact</a></li>
+    </ul>
+    <div class="sidebar-contact">
+  <a href="demolog.html" class="btn btn-gold">Ulama Portal</a>
+</div>
+    <div class="sidebar-footer"><p>© 2026 Abrari Ulama Council</p></div>
+  </div>
+</div>
+
+<!-- NOTIFICATION BAR -->
+<div class="auc-notification">
+  <div class="notification-label"><i class="bi bi-megaphone-fill"></i> NOTIFICATIONS</div>
+  <div class="notification-track">
+    <div class="notification-content">
+      <span><i class="bi bi-bell-fill"></i> Welcome to Abrari Ulama Council Official Website</span>
+      <span><i class="bi bi-star-fill"></i> AUC Membership Registration – Coming Soon</span>
+      <span><i class="bi bi-calendar-event"></i> Stay Updated with Upcoming AUC Events</span>
+    </div>
+    <div class="notification-content" aria-hidden="true">
+      <span><i class="bi bi-bell-fill"></i> Welcome to Abrari Ulama Council Official Website</span>
+      <span><i class="bi bi-star-fill"></i> AUC Membership Registration – Coming Soon</span>
+      <span><i class="bi bi-calendar-event"></i> Stay Updated with Upcoming AUC Events</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-section py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center">
+        <h4>إِنَّ الْأَبْرَارَ لَفِي نَعِيمٍ</h4><br>
+        <h3 class="section-title">(AUC)</h3>
+        <h3 class="section-title">Abrar Ulama Council</h3>
+        <p class="about-text">
+          Abrari Ulama Council (AUC) is a collective of Ulama who graduated from
+          Jamiya Rahmaniyya Arabic College (Run by Majlisul Abrar), Vaduthala.
+        </p>
+        <a href="https://abrartrust.com/" class="btn btn-gold mt-3">Majlisul Abrar</a>
+      </div>
+      <div class="col-lg-6">
+        <img src="images/3.jpg" class="about-image img-fluid" alt="Alumni gathering">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP (FOUNDER) -->
+<section class="leadership-section py-5" id="leadership">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">OUR LEADERSHIP</p>
+      <h2 class="section-title">الْعُلَمَاءُ وَرَثَةُ الْأَنْبِيَاءِ</h2>
+      <p class="leadership-description">فَضْلُ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِ الْقَمَرِ عَلَى سَائِرِ الْكَوَاكِبِ</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="leader-card">
+          <img src="images/Shaikhuna.png" class="leader-image" alt="Shaikhuna Vaduthala V.M.Moosa Usthad">
+          <div class="leader-info text-center">
+            <p class="leader-role">OUR FOUNDER</p>
+            <h4>Shaikhuna Vaduthala V.M.Moosa Usthad (M.F.B)</h4>
+            <p class="leader-bio">Prominent Islamic scholar, educator, and organizational leader from Kerala, India.<br>(1932–2019)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALUMNI DIRECTORY -->
+<section class="alumni-directory-section" id="alumni">
+  <div class="container">
+
+    <div class="alumni-heading text-center">
+      <p class="alumni-subtitle">ABRAR ALUMNI ASSOCIATION</p>
+      <h2 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Leadership</h2>
+      <p class="alumni-description">Respected scholars, leaders and committee members of AUC. Click a profile to see full details.</p>
+    </div>
+
+    <!-- TOP LEADERS -->
+    <div class="row justify-content-center g-4 top-leaders" id="leaderContainer">
+      <div class="col-6 col-md-4">
+        <div class="directory-card" onclick="openProfile('member1')">
+          <img src="images/ibrahim.jpeg" class="directory-image" alt="Ibrahim Al Abrari MFB">
+          <div class="directory-info"><span class="directory-role">PRESIDENT</span><h5>Ibrahim Al Abrari MFB</h5><p>Eranakulam</p></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="directory-card" onclick="openProfile('member2')">
+          <img src="images/khader.jpeg" class="directory-image" alt="Abdul Khadir Al Abrari">
+          <div class="directory-info"><span class="directory-role">GENERAL SECRETARY</span><h5>Abdul Khadir Al Abrari</h5><p>Pathanamthitta</p></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="directory-card" onclick="openProfile('member3')">
+          <img src="images/thaqyudeen.jpeg" class="directory-image" alt="Thaqiyudheen Al Abrari">
+          <div class="directory-info"><span class="directory-role">TREASURER</span><h5>Thaqiyudheen Al Abrari</h5><p>Alappuzha</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="committee-heading"><span></span><h4>Committee Members</h4><span></span></div>
+
+    <!-- COMMITTEE MEMBERS -->
+    <div class="committee-grid" id="memberContainer">
+      <div class="directory-card" onclick="openProfile('member4')"><img src="images/aliyar.jpeg" class="directory-image" alt="Aliyar Al Abrari"><div class="directory-info"><h5>Aliyar Al Abrari</h5><p>Idukki</p></div></div>
+      <div class="directory-card" onclick="openProfile('member5')"><img src="images/shareef.jpeg" class="directory-image" alt="M.Shareef Al Abrari"><div class="directory-info"><h5>M.Shareef Al Abrari</h5><p>Kottayam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member6')"><img src="images/ashraf.jpeg" class="directory-image" alt="Ashraf Al Abrari"><div class="directory-info"><h5>Ashraf Al Abrari</h5><p>Eranakulam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member7')"><img src="images/buqari.jpeg" class="directory-image" alt="Buqari Al Abrari"><div class="directory-info"><h5>Buqari Al Abrari</h5><p>Trivandrum</p></div></div>
+      <div class="directory-card" onclick="openProfile('member8')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Muneeer Al Abrari"><div class="directory-info"><h5>Muneeer Al Abrari</h5><p>Alappuzha</p></div></div>
+      <div class="directory-card" onclick="openProfile('member9')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Twaha Al Abrari"><div class="directory-info"><h5>Twaha Al Abrari</h5><p>Kollam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member10')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Ajmal Al Abrari"><div class="directory-info"><h5>Ajmal Al Abrari</h5><p>Trissur</p></div></div>
+      <div class="directory-card" onclick="openProfile('member11')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Haris Al Abrari"><div class="directory-info"><h5>Haris Al Abrari</h5><p>Alappuzha</p></div></div>
+      <div class="directory-card" onclick="openProfile('member12')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Shafi Shahid Al Abrari"><div class="directory-info"><h5>Shafi Shahid Al Abrari</h5><p>Kottayam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member13')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Mubarak Al Abrari"><div class="directory-info"><h5>Mubarak Al Abrari</h5><p>Eranakulam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member14')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Unais Al Abrari"><div class="directory-info"><h5>Unais Al Abrari</h5><p>Trivandrum</p></div></div>
+      <div class="directory-card" onclick="openProfile('member15')"><img src="images/member-15.jpg" class="directory-image" alt="Ashiq Al Abrari"><div class="directory-info"><h5>Ashiq Al Abrari</h5><p>Kollam</p></div></div>
+      <div class="directory-card" onclick="openProfile('member16')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Badusha Al Abrari"><div class="directory-info"><h5>Badusha Al Abrari</h5><p>Idukki</p></div></div>
+      <div class="directory-card" onclick="openProfile('member17')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Anvar Al Abrari"><div class="directory-info"><h5>Anvar Al Abrari</h5><p>Pathanamthitta</p></div></div>
+      <div class="directory-card" onclick="openProfile('member18')"><img src="images/Kerala Scholar with Ornate Book.png" class="directory-image" alt="Ajsal Al Abrari"><div class="directory-info"><h5>Ajsal Al Abrari</h5><p>Kannur</p></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MEMBER PROFILE POPUP -->
+<div class="modal fade" id="memberProfileModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content profile-modal">
+      <div class="modal-header">
+        <h5 class="modal-title">Member Profile</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4">
+            <img id="profileImage" src="" alt="Member Profile" class="profile-image">
+          </div>
+          <div class="col-md-8">
+            <h3 id="profileName">Member Name</h3>
+            <p class="profile-role" id="profileRole">AUC Alumni Member</p>
+            <hr>
+            <p><strong>Age:</strong> <span id="profileAge"></span></p>
+            <p><strong>Degree:</strong> <span id="profileDegree"></span></p>
+            <p><strong>Address:</strong> <span id="profileAddress"></span></p>
+            <p><strong>Email:</strong> <a id="profileEmail" href="#"></a></p>
+            <p><strong>Phone:</strong> <a id="profilePhone" href="#"></a></p>
+            <p><strong>Biography:</strong></p>
+            <p id="profileBio"></p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ACTIVITIES -->
+<section class="activities-section py-5" id="activities">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">WHAT WE DO</p>
+      <h2 class="section-title"></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="activity-card">
+          <img src="images/pardees.jpeg" alt="Educational Program" class="activity-image">
+          <div class="activity-info">
+            <span class="activity-category">Activities</span>
+            <h4>Our Activities</h4>
+            <p>Organizing educational sessions, seminars and knowledge-sharing programs.</p><br>
+            <a href="demopage.html" class="gold-btn">GO AHEAD <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events-section py-5" id="events">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">STAY CONNECTED</p>
+      <h2 class="section-title">Upcoming Events</h2>
+      <p class="events-description">Join us in our upcoming programs and gatherings.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><div class="event-card">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=85" alt="Annual Alumni Meet" class="event-image">
+        <div class="event-info"><span class="event-date">15 DEC 2026</span><h4>Annual Alumni Meet</h4>
+          <p class="event-location"><span>Location:</span> Vaduthala, Kerala</p>
+          <p>A special gathering to reconnect with fellow alumni and strengthen our brotherhood.</p>
+          <a href="#contact" class="event-link">Contact for Details →</a></div>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="event-card">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=85" alt="Educational Conference" class="event-image">
+        <div class="event-info"><span class="event-date">20 DEC 2026</span><h4>Educational Conference</h4>
+          <p class="event-location"><span>Location:</span> Kochi, Kerala</p>
+          <p>An opportunity for scholars to share knowledge and discuss educational development.</p>
+          <a href="#contact" class="event-link">Contact for Details →</a></div>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="event-card">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=85" alt="Community Gathering" class="event-image">
+        <div class="event-info"><span class="event-date">05 JAN 2027</span><h4>Community Gathering</h4>
+          <p class="event-location"><span>Location:</span> Kerala, India</p>
+          <p>Bringing members together for meaningful discussions and community engagement.</p>
+          <a href="#contact" class="event-link">Contact for Details →</a></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news-section py-5" id="news">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">LATEST UPDATES</p>
+      <h2 class="section-title">News &amp; Announcements</h2>
+      <p class="news-description">Stay informed about the latest happenings and announcements from AUC.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><div class="news-card">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=85" alt="AUC Announcement" class="news-image">
+        <div class="news-info"><span class="news-date">10 NOV 2026</span><h4>AUC Annual Gathering Announcement</h4>
+          <p>Important information regarding the upcoming annual gathering of AUC members.</p>
+          <a href="#contact" class="news-link">Read More →</a></div>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="news-card">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=85" alt="Educational News" class="news-image">
+        <div class="news-info"><span class="news-date">05 NOV 2026</span><h4>Educational Initiative</h4>
+          <p>A new initiative to encourage knowledge sharing and academic development.</p>
+          <a href="#contact" class="news-link">Read More →</a></div>
+      </div></div>
+      <div class="col-md-6 col-lg-4"><div class="news-card">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=85" alt="Community News" class="news-image">
+        <div class="news-info"><span class="news-date">01 NOV 2026</span><h4>Community Development Program</h4>
+          <p>Updates on AUC's ongoing community engagement and development activities.</p>
+          <a href="#contact" class="news-link">Read More →</a></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY LIGHTBOX -->
+<div class="modal fade" id="galleryModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-dark">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center pt-0">
+        <img src="" id="galleryPreviewImage" class="img-fluid rounded" alt="Gallery Preview">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">GET IN TOUCH</span>
+      <h2 class="section-title" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Let's Stay Connected</h2>
+      <p class="contact-description">Have a question or want to connect with AUC? We would love to hear from you.</p>
+    </div>
+    
+      <div class="col-lg-7">
+        <div class="contact-form-box">
+          <h3 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">Your Name</label><input type="text" class="form-control" id="contactName" placeholder="Enter your name" required></div>
+              <div class="col-md-6"><label class="form-label">Email Address</label><input type="email" class="form-control" id="contactEmail" placeholder="Enter your email" required></div>
+              <div class="col-12"><label class="form-label">Subject</label><input type="text" class="form-control" id="contactSubject" placeholder="Enter subject" required></div>
+              <div class="col-12"><label class="form-label">Your Message</label><textarea class="form-control" id="contactMessage" rows="5" placeholder="Write your message..." required></textarea></div>
+              <div class="col-12"><button type="submit" class="btn btn-gold contact-submit">Send Message <i class="bi bi-arrow-right ms-2"></i></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="auc-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo"><span class="brand-mark">AUC</span><span>Abrari Ulama Council</span></a>
+          <p>United by knowledge, connected by values. Building a strong community through education, collaboration and service.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-links"><h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About AUC</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#alumni">Directory</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-links"><h5>Explore</h5>
+          <ul>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#news">News &amp; Updates</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-links"><h5>Contact Us</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt"></i> Vaduthala, Kochi, Kerala</li>
+            <li><i class="bi bi-envelope"></i> info@auc.org</li>
+            <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footerYear"></span> Abrari Ulama Council. All Rights Reserved.</p>
+      <a href="#home">Back to Top <i class="bi bi-arrow-up"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- BOOTSTRAP JS + YOUR SCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

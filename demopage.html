@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abrar Ulama Council – Coming Soon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep: #0c3a33;
+    --deeper: #082a25;
+    --ivory: #f3efe4;
+    --brass: #c8a45a;
+    --mist: #9fb8b0;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Instrument Sans", system-ui, sans-serif;
+    --arabic: "Amiri", "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: var(--sans);
+    color: var(--ivory);
+    background-color: var(--deep);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c8a45a' stroke-opacity='.13' stroke-width='1'%3E%3Crect x='16' y='16' width='48' height='48'/%3E%3Crect x='16' y='16' width='48' height='48' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E"),
+      radial-gradient(ellipse at 50% 40%, rgba(12,58,51,0) 0%, var(--deeper) 80%);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 1.5rem 3rem;
+    gap: 2.5rem;
+  }
+
+  /* Emblem: nested eight-point star */
+  .emblem { width: 84px; height: 84px; animation: settle 1.4s ease-out both; }
+  @keyframes settle {
+    from { opacity: 0; transform: rotate(-45deg) scale(.8); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  .bismillah {
+    font-family: var(--arabic);
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+    color: var(--brass);
+    margin-bottom: 1.25rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2.6rem, 9vw, 5.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+  }
+  .lede {
+    max-width: 34rem;
+    margin: 1.5rem auto 0;
+    color: var(--mist);
+    font-size: 1.05rem;
+  }
+
+  /* Countdown */
+  .countdown {
+    display: flex;
+    gap: clamp(1rem, 4vw, 2.5rem);
+    justify-content: center;
+    border-top: 1px solid rgba(200,164,90,.35);
+    border-bottom: 1px solid rgba(200,164,90,.35);
+    padding: 1.25rem clamp(1rem, 5vw, 3rem);
+  }
+  .unit { min-width: 4.2rem; }
+  .unit b {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2rem, 7vw, 3.4rem);
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+  .unit span { font-size: .85rem; color: var(--mist); }
+
+  /* Notify form */
+  .notify p { margin-bottom: .9rem; color: var(--ivory); }
+  .notify .row {
+    display: flex;
+    gap: .5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .notify input {
+    font: inherit;
+    width: min(20rem, 100%);
+    padding: .8rem 1rem;
+    background: rgba(243,239,228,.07);
+    border: 1px solid rgba(243,239,228,.3);
+    border-radius: 2px;
+    color: var(--ivory);
+  }
+  .notify input::placeholder { color: var(--mist); }
+  .notify button {
+    font: inherit;
+    font-weight: 500;
+    padding: .8rem 1.5rem;
+    background: var(--brass);
+    color: var(--deeper);
+    border: 1px solid var(--brass);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .notify button:hover { background: #d8b878; }
+  .notify input:focus-visible,
+  .notify button:focus-visible { outline: 2px solid var(--ivory); outline-offset: 3px; }
+  #msg { min-height: 1.6rem; margin-top: .8rem; color: var(--brass); font-size: .95rem; }
+
+  footer { font-size: .85rem; color: var(--mist); }
+
+  @media (max-width: 420px) {
+    .unit { min-width: 3.4rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .emblem { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <svg class="emblem" viewBox="0 0 100 100" fill="none" stroke="#c8a45a" stroke-width="2" aria-hidden="true">
+    <rect x="18" y="18" width="64" height="64"/>
+    <rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)"/>
+    <rect x="33" y="33" width="34" height="34" transform="rotate(22.5 50 50)" stroke-width="1.5"/>
+    <circle cx="50" cy="50" r="6" fill="#c8a45a" stroke="none"/>
+  </svg>
+
+  <header>
+    <p class="bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+    <h1>Abrar Ulama<br>Council</h1>
+    <p class="lede">Our new website is being prepared. Soon you will find our scholars, guidance, and community programmes here.</p>
+  </header>
+
+  <div class="countdown" role="timer" aria-label="Time until launch">
+    <div class="unit"><b id="d">00</b><span>Days</span></div>
+    <div class="unit"><b id="h">00</b><span>Hours</span></div>
+    <div class="unit"><b id="m">00</b><span>Minutes</span></div>
+    <div class="unit"><b id="s">00</b><span>Seconds</span></div>
+  </div>
+
+  <section class="notify">
+    <p>Leave your email and we will let you know when we open.</p>
+    <div class="row">
+      <input type="email" id="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+      <button type="button" id="go">Notify Us</button>
+    </div>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </section>
+
+  <footer>&copy; <span id="yr">2027</span> Abrar Ulama Council</footer>
+</main>
+
+<script>
+  // Change this date to your launch date
+  var launch = new Date("2027-02-01T09:00:00").getTime();
+
+  function pad(n) { return String(n).padStart(2, "0"); }
+  function tick() {
+    var diff = Math.max(0, launch - Date.now());
+    document.getElementById("d").textContent = pad(Math.floor(diff / 864e5));
+    document.getElementById("h").textContent = pad(Math.floor(diff % 864e5 / 36e5));
+    document.getElementById("m").textContent = pad(Math.floor(diff % 36e5 / 6e4));
+    document.getElementById("s").textContent = pad(Math.floor(diff % 6e4 / 1e3));
+  }
+  tick();
+  setInterval(tick, 1000);
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // Front-end only: connect this to your email service or backend
+  document.getElementById("go").addEventListener("click", function () {
+    var email = document.getElementById("email");
+    var msg = document.getElementById("msg");
+    if (email.checkValidity() && email.value.trim()) {
+      msg.textContent = "Thank you. We will email you at launch.";
+      email.value = "";
+    } else {
+      msg.textContent = "Enter a valid email address.";
+    }
+  });
+</script>
+</body>
+</html>

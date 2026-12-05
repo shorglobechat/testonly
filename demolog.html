@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Member Login – Abrar Ulama Council</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep: #0c3a33;
+    --deeper: #082a25;
+    --ivory: #f3efe4;
+    --brass: #c8a45a;
+    --mist: #9fb8b0;
+    --error: #f0a08a;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Instrument Sans", system-ui, sans-serif;
+    --arabic: "Amiri", "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    color: var(--ivory);
+    background-color: var(--deep);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c8a45a' stroke-opacity='.13' stroke-width='1'%3E%3Crect x='16' y='16' width='48' height='48'/%3E%3Crect x='16' y='16' width='48' height='48' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E"),
+      radial-gradient(ellipse at 50% 40%, rgba(12,58,51,0) 0%, var(--deeper) 80%);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+  }
+  .card {
+    width: min(26rem, 100%);
+    background: rgba(8,42,37,.88);
+    border: 1px solid rgba(200,164,90,.4);
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+  .emblem { width: 56px; height: 56px; margin-bottom: 1rem; }
+  .bismillah { font-family: var(--arabic); color: var(--brass); font-size: 1.4rem; }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.9rem;
+    line-height: 1.15;
+    margin: .5rem 0 .4rem;
+  }
+  .sub { color: var(--mist); font-size: .95rem; margin-bottom: 1.75rem; }
+
+  form { text-align: left; }
+  label { display: block; font-size: .9rem; margin-bottom: .35rem; }
+  .field { margin-bottom: 1.1rem; }
+  input {
+    font: inherit;
+    width: 100%;
+    padding: .8rem 1rem;
+    background: rgba(243,239,228,.07);
+    border: 1px solid rgba(243,239,228,.3);
+    border-radius: 2px;
+    color: var(--ivory);
+  }
+  input::placeholder { color: var(--mist); }
+  input:focus-visible, button:focus-visible, .link:focus-visible {
+    outline: 2px solid var(--ivory);
+    outline-offset: 3px;
+  }
+  .pw { position: relative; }
+  .pw input { padding-right: 4.5rem; }
+  .toggle {
+    position: absolute; right: .5rem; top: 50%; transform: translateY(-50%);
+    background: none; border: 0; color: var(--brass);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: .3rem .5rem;
+  }
+  .btn {
+    font: inherit; font-weight: 500;
+    width: 100%;
+    padding: .85rem 1rem;
+    background: var(--brass);
+    color: var(--deeper);
+    border: 1px solid var(--brass);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .btn:hover { background: #d8b878; }
+  .link {
+    background: none; border: 0; font: inherit; font-size: .9rem;
+    color: var(--brass); cursor: pointer; text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .forgot-row { text-align: center; margin-top: 1.1rem; }
+  #msg { min-height: 1.5rem; margin-top: 1rem; font-size: .92rem; text-align: center; }
+  #msg.err { color: var(--error); }
+  #msg.ok { color: var(--brass); }
+
+  /* Forgot password panel */
+  #forgot {
+    display: none;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(200,164,90,.35);
+    text-align: left;
+  }
+  #forgot.open { display: block; }
+  #forgot h2 { font-family: var(--serif); font-weight: 400; font-size: 1.25rem; margin-bottom: .4rem; }
+  #forgot p { color: var(--mist); font-size: .92rem; margin-bottom: 1rem; }
+  #forgotMsg { margin-top: .9rem; color: var(--brass); font-size: .92rem; min-height: 1.4rem; }
+
+  .demo-note { margin-top: 1.5rem; font-size: .8rem; color: var(--mist); text-align: center; }
+</style>
+</head>
+<body>
+<main class="card">
+  <svg class="emblem" viewBox="0 0 100 100" fill="none" stroke="#c8a45a" stroke-width="2" aria-hidden="true">
+    <rect x="18" y="18" width="64" height="64"/>
+    <rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)"/>
+    <rect x="33" y="33" width="34" height="34" transform="rotate(22.5 50 50)" stroke-width="1.5"/>
+    <circle cx="50" cy="50" r="6" fill="#c8a45a" stroke="none"/>
+  </svg>
+  <p class="bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+  <h1>Member login</h1>
+  <p class="sub">Sign in with your AUC Unique ID.</p>
+
+  <form id="loginForm" novalidate>
+    <div class="field">
+      <label for="uid">AUC Unique ID</label>
+      <input type="text" id="uid" placeholder="e.g. AUC-1001" autocomplete="username">
+    </div>
+    <div class="field">
+      <label for="pw">Password</label>
+      <div class="pw">
+        <input type="password" id="pw" placeholder="Enter your password" autocomplete="current-password">
+        <button type="button" class="toggle" id="toggle" aria-label="Show password">Show</button>
+      </div>
+    </div>
+    <button type="submit" class="btn">Sign in</button>
+    <div class="forgot-row">
+      <button type="button" class="link" id="forgotBtn" aria-expanded="false" aria-controls="forgot">Forgot password?</button>
+    </div>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </form>
+
+  <section id="forgot">
+    <h2>Forgot your password?</h2>
+    <p>Let the council know. Enter your AUC Unique ID and we will contact you to reset it.</p>
+    <div class="field">
+      <label for="fid">AUC Unique ID</label>
+      <input type="text" id="fid" placeholder="e.g. AUC-1001">
+    </div>
+    <button type="button" class="btn" id="informBtn">Inform the council</button>
+    <div id="forgotMsg" role="status" aria-live="polite"></div>
+  </section>
+
+  <p class="demo-note">Demo page. Try ID <b>AUC-1001</b> and password <b>demo123</b>.</p>
+</main>
+
+<script>
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Show / hide password
+  $("toggle").addEventListener("click", function () {
+    var hidden = $("pw").type === "password";
+    $("pw").type = hidden ? "text" : "password";
+    this.textContent = hidden ? "Hide" : "Show";
+    this.setAttribute("aria-label", hidden ? "Hide password" : "Show password");
+  });
+
+  // Demo sign in (replace with a real server check)
+  $("loginForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var msg = $("msg");
+    var id = $("uid").value.trim().toUpperCase();
+    var pw = $("pw").value;
+    msg.className = "";
+    if (!id || !pw) {
+      msg.className = "err";
+      msg.textContent = "Enter your AUC Unique ID and password.";
+    } else if (id === "AUC-1001" && pw === "demo123") {
+      msg.className = "ok";
+      msg.textContent = "Signed in. Welcome to the demo dashboard.";
+    } else {
+      msg.className = "err";
+      msg.textContent = "ID or password is incorrect.";
+    }
+  });
+
+  // Forgot password panel
+  $("forgotBtn").addEventListener("click", function () {
+    var open = $("forgot").classList.toggle("open");
+    this.setAttribute("aria-expanded", open);
+    if (open) { $("fid").value = $("uid").value; $("fid").focus(); }
+  });
+
+  // Inform the council (demo: connect to email or backend)
+  $("informBtn").addEventListener("click", function () {
+    var out = $("forgotMsg");
+    var id = $("fid").value.trim();
+    out.style.color = id ? "" : "var(--error)";
+    out.textContent = id
+      ? "Thank you. The council has been informed and will contact you about " + id.toUpperCase() + "."
+      : "Enter your AUC Unique ID first.";
+  });
+</script>
+</body>
+</html>
